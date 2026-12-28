@@ -4,6 +4,9 @@
 
 # 🌍 Küresel Savunma Sanayii Yapılanmaları
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 **22+ Ülke, 15 Yapılanma Modeli — Savunma Ekonomisi, Sistem Mühendisliği, Dual-Use Sağlık Teknolojileri ve Siber-Fiziksel Veri Egemenliği Doktrin Deposu**
 
 [![Lisans: MIT](https://img.shields.io/badge/Lisans-MIT-0EA5E9.svg)](LICENSE)
